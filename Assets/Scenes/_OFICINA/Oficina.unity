@@ -93,7 +93,7 @@ LightmapSettings:
     m_ExportTrainingData: 0
     m_TrainingDataDestination: TrainingData
     m_LightProbeSampleCountMultiplier: 4
-  m_LightingDataAsset: {fileID: 0}
+  m_LightingDataAsset: {fileID: 112000000, guid: 391229ac5e70c8e41a5cb082841f1385, type: 2}
   m_LightingSettings: {fileID: 4890085278179872738, guid: b0626cfe8fd8cd84f906096c3af396dc, type: 2}
 --- !u!196 &4
 NavMeshSettings:
@@ -352,7 +352,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 0, y: 0.14856528, z: 0.98077506, w: 0.12652504}
+  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
@@ -479,7 +479,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 0, y: 0.4249132, z: 0.9021893, w: 0.074183345}
+  m_BoundingSphereOverride: {x: 2.0387482e-38, y: 1.8183428e-37, z: 3.67342e-40, w: 6.887662e-39}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
@@ -773,7 +773,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 0, y: 0.63561636, z: 0.2973774, w: -0.71243143}
+  m_BoundingSphereOverride: {x: 0, y: 4.5e-44, z: 0, w: 9.1835e-41}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
@@ -1278,7 +1278,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 0, y: -0.78874266, z: 0.0068948055, w: -0.6146848}
+  m_BoundingSphereOverride: {x: 4.500305e-39, y: 4.545857e-39, z: NaN, w: 1.1112094e-38}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
